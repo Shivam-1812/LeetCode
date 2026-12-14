@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shivam-1812/LeetCode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Shivam-1812/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Shivam-1812/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Shivam-1812/LeetCode/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shivam-1812/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivam-1812/LeetCode/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/Shivam-1812/LeetCode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Shivam-1812/LeetCode/tree/master/0135-candy) |
 | [0678-valid-parenthesis-string](https://github.com/Shivam-1812/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivam-1812/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Shivam-1812/LeetCode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Shivam-1812/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Shivam-1812/LeetCode/tree/master/0125-valid-palindrome) |
