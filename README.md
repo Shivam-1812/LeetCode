@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shivam-1812/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Shivam-1812/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0068-text-justification](https://github.com/Shivam-1812/LeetCode/tree/master/0068-text-justification) |
+| [0075-sort-colors](https://github.com/Shivam-1812/LeetCode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shivam-1812/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Shivam-1812/LeetCode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Shivam-1812/LeetCode/tree/master/0135-candy) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Shivam-1812/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Shivam-1812/LeetCode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Shivam-1812/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Shivam-1812/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Shivam-1812/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shivam-1812/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/Shivam-1812/LeetCode/tree/master/0151-reverse-words-in-a-string) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Shivam-1812/LeetCode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Shivam-1812/LeetCode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Shivam-1812/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -240,4 +243,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shivam-1812/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shivam-1812/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
