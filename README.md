@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shivam-1812/LeetCode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Shivam-1812/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shivam-1812/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivam-1812/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shivam-1812/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Shivam-1812/LeetCode/tree/master/0012-integer-to-roman) |
 | [0141-linked-list-cycle](https://github.com/Shivam-1812/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shivam-1812/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivam-1812/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Shivam-1812/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Shivam-1812/LeetCode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Shivam-1812/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Shivam-1812/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shivam-1812/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shivam-1812/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Binary Search
 |  |
@@ -233,4 +237,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shivam-1812/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivam-1812/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
